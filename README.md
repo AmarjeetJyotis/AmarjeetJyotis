@@ -1,10 +1,10 @@
 <a href="https://amarjeett.vercel.app/"><img width="100%" src="assets/identity.gif" alt="Amarjeet Kumar — Software Engineer | Cloud &amp; DevOps Enthusiast"></a>
 
-<img width="100%" src="assets/about.gif" alt="About Amarjeet • Aspiring software engineer focused on cloud engineering and DevOps • Chandigarh University, 2025">
+<img width="100%" src="assets/about.gif" alt="About Amarjeet Kumar — Cloud, DevOps and backend development. Expand the full terminal below for all ten entries.">
 
-<a href="https://github.com/AmarjeetJyotis?tab=repositories"><img width="100%" src="assets/stats.gif" alt="Activity, public repository stars, repositories and language breakdown"></a>
-
-<a href="https://github.com/AmarjeetJyotis#year-list-container"><img width="100%" src="assets/contributions.gif" alt="Contribution calendar and streaks over the past year"></a>
+<!-- activity:start -->
+<p align="center"><a href="https://github.com/AmarjeetJyotis?tab=repositories">Public repositories</a> · <a href="https://github.com/AmarjeetJyotis#year-list-container">GitHub activity</a></p>
+<!-- activity:end -->
 
 <img width="100%" src="assets/projects.gif" alt="Projects — click a card to view the repository">
 
@@ -35,12 +35,16 @@ Amarjeet Kumar
 Software Engineer | Cloud & DevOps Enthusiast
 
 $ git log --graph --oneline --decorate
-* career: Aspiring Software Engineer
-* focus: Cloud Engineering & DevOps
-* builds: Scalable applications and cloud-native solutions
-* skills: Java, Spring Boot, REST APIs, Docker
-* cloud: AWS, Kubernetes, Terraform
-* tools: Linux, Git, CI/CD, RabbitMQ
+* career: Aspiring Software Engineer | Cloud & DevOps
+* focus: Cloud Engineering, DevOps & Backend Development
+* builds: REST APIs, backend services & containerized applications
+* backend: Node.js, Express.js, JavaScript
+* containers: Docker, Kubernetes
+* cloud: AWS
+* infrastructure: Terraform
+* automation: CI/CD, Linux, Git & GitHub
+* database: MongoDB, MySQL
+* messaging: RabbitMQ
 
 $ cat education.txt
 B.E. Computer Science & Engineering
