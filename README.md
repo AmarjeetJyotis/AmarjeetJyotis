@@ -72,7 +72,7 @@ $ echo "Learning, Building and Growing 🚀"
 
 </details>
 
-<details>
+<details open>
 <summary>Languages, tools & profiles</summary>
 
 ## 🛠️ Languages & Tools
