@@ -3,7 +3,12 @@
 <img width="100%" src="assets/about.gif" alt="About Amarjeet Kumar — Cloud, DevOps and backend development. Expand the full terminal below for all ten entries.">
 
 <!-- activity:start -->
-<p align="center"><a href="https://github.com/AmarjeetJyotis?tab=repositories">Public repositories</a> · <a href="https://github.com/AmarjeetJyotis#year-list-container">GitHub activity</a></p>
+<p align="center">
+<a href="https://github.com/AmarjeetJyotis?tab=repositories"><img width="49%" src="assets/stats.gif" alt="Commits, PRs and issues in the past year, plus current public non-fork stars and repositories"></a>
+<a href="https://github.com/AmarjeetJyotis?tab=repositories"><img width="49%" src="assets/languages.gif" alt="Primary languages by public non-fork repository count"></a>
+</p>
+
+<a href="https://github.com/AmarjeetJyotis#year-list-container"><img width="100%" src="assets/contributions.gif" alt="Contributions, current and longest streak in the past year"></a>
 <!-- activity:end -->
 
 <img width="100%" src="assets/projects.gif" alt="Projects — click a card to view the repository">
