@@ -9,6 +9,10 @@
 <a href="https://drive.google.com/file/d/1OOUlZD42tTtS9-9VdFJlwqw6Rsz8WN7f/view"><img width="24%" src="assets/resume.png" alt="Resume"></a>
 <a href="https://www.linkedin.com/in/amarjeet-jyotish/"><img width="24%" src="assets/linkedin.png" alt="LinkedIn"></a>
 <a href="mailto:ak7462514@gmail.com"><img width="24%" src="assets/email.png" alt="Email"></a>
+<a href="https://leetcode.com/u/AmarjeetJyotish/"><img width="24%" src="assets/leetcode.png" alt="LeetCode"></a>
+<a href="https://linktr.ee/AmarjeetKumarJyotish"><img width="24%" src="assets/linktree.png" alt="Linktree"></a>
+<a href="https://www.instagram.com/amarjeetjyotish/"><img width="24%" src="assets/instagram.png" alt="Instagram"></a>
+<a href="https://www.facebook.com/amarjeetaryan.aaryan"><img width="24%" src="assets/facebook.png" alt="Facebook"></a>
 </p>
 
 <img width="100%" src="assets/projects.gif" alt="Projects — click a card to view the repository">
@@ -81,12 +85,7 @@ $ echo "Learning, Building and Growing 🚀"
 <a href="https://github.com/AmarjeetJyotis#year-list-container"><img width="100%" src="assets/contributions.gif" alt="Contributions, current and longest streak in the past year"></a>
 <!-- activity:end -->
 
-<p align="center">
-<a href="https://leetcode.com/u/AmarjeetJyotish/"><img width="24%" src="assets/leetcode.png" alt="LeetCode"></a>
-<a href="https://linktr.ee/AmarjeetKumarJyotish"><img width="24%" src="assets/linktree.png" alt="Linktree"></a>
-<a href="https://www.instagram.com/amarjeetjyotish/"><img width="24%" src="assets/instagram.png" alt="Instagram"></a>
-<a href="https://www.facebook.com/amarjeetaryan.aaryan"><img width="24%" src="assets/facebook.png" alt="Facebook"></a>
-</p>
+
 
 <p align="center"><a href="https://github.com/AmarjeetJyotis?tab=repositories">Browse all repositories</a></p>
 
