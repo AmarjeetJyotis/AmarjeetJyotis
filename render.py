@@ -5,18 +5,8 @@ import os,json,urllib.request,random,io
 from collections import Counter
 from multiprocessing import Pool
 user='AmarjeetJyotis'
-data=None
-avatar=None
-if os.getenv('PROFILE_TOKEN'):
- q="""query($login:String!){user(login:$login){contributionsCollection{totalCommitContributions totalIssueContributions totalPullRequestContributions totalPullRequestReviewContributions contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}} repositories(first:100,privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false,orderBy:{field:PUSHED_AT,direction:DESC}){nodes{primaryLanguage{name}}}}}"""
- req=urllib.request.Request('https://api.github.com/graphql',json.dumps(dict(query=q,variables=dict(login=user))).encode(),{'Authorization':'Bearer '+os.environ['PROFILE_TOKEN'],'Content-Type':'application/json'})
- with urllib.request.urlopen(req,timeout=30) as r: result=json.load(r)
- if result.get('errors'):raise ValueError(result['errors'])
- u=result['data']['user']
- data=u['contributionsCollection']
- langs=Counter(r['primaryLanguage']['name'] for r in u['repositories']['nodes'] if r['primaryLanguage'])
 avatar=Image.open('assets/portrait.png').convert('L')
-colors='08140c 0e2115 103620 10522a 197737 21a346 36cd54 63ee79 a5fbb0 f0faf1 92ae9b 547360 0d1117 2580ec d2eeff ff942a'.split()
+colors='081509 102412 103820 10532b 197735 24ae39 34d545 4cf552 a5fbb0 f0faf1 92ae9b 547360 0d1117 2580ec d2eeff ff942a'.split()
 pal=bytes.fromhex(''.join(colors)).ljust(768,b'\0')
 def canvas(w,h,b=0):
  a=Image.new('P',(w,h),b);a.putpalette(pal);return a
@@ -64,123 +54,152 @@ def hero():
   txt(951,191,'Less',13,10)
   for i in range(5):box(996+i*15,191,12,12,2+i)
   txt(1080,191,'More',13,10)
- if phase<1.54 or phase>3.08:txt(398,231,'Software Engineer | Cloud & DevOps Enthusiast',26)
- if phase<1.74 or phase>3.24:txt(398,285,'India  /  Cloud-native microservices',20,10,False)
+ if phase<1.54 or phase>3.08:txt(398,231,'Software Engineer | Cloud & DevOps',30)
+ if phase<1.74 or phase>3.24:txt(398,285,'India',20,10,False)
  if phase<1.94 or phase>3.44:txt(398,326,'@AmarjeetJyotis',18,6)
-def stats():
- box(565,0,20,360,12)
- if data:
-  vals=[data['total'+k+'Contributions'] for k in ('Commit','PullRequest','Issue','PullRequestReview')]
-  labels=['Commits','PRs','Issues','Reviews']
-  top=langs.most_common(5)
+import datetime as dt, math
+from pathlib import Path
+projects=[
+ ('Cake Delight','Cake-Delight-A-Cloud-Native-Cake-Ordering-Platform','Cake ordering with Spring Boot and RabbitMQ.','Java'),
+ ('Smart Contact Form','Smart-Contact-Form-Automation','Automates form entry with Selenium and AI.','Python'),
+ ('AI Rubik’s Cube Solver','Ai-Rubiks-Cube-Solver','Predicts cube moves using a neural network.','Python'),
+ ('Employee Management','Employee-Management-Microservice-using-SpringBoot','A Spring Boot service for employee records.','Java')]
+def fetch():
+ token=os.getenv('PROFILE_TOKEN')
+ if not token:return None
+ q="""query($login:String!,$cursor:String){user(login:$login){
+ contributionsCollection{totalCommitContributions totalIssueContributions totalPullRequestContributions contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}
+ repositories(first:100,after:$cursor,privacy:PUBLIC,ownerAffiliations:[OWNER],isFork:false){
+ pageInfo{hasNextPage endCursor} nodes{name stargazerCount primaryLanguage{name}}}
+ }}"""
+ nodes=[];cursor=None
+ while True:
+  req=urllib.request.Request('https://api.github.com/graphql',json.dumps(dict(query=q,variables=dict(login=user,cursor=cursor))).encode(),{'Authorization':'Bearer '+token,'Content-Type':'application/json'})
+  with urllib.request.urlopen(req,timeout=40) as r: result=json.load(r)
+  if result.get('errors'):raise ValueError(result['errors'])
+  u=result['data']['user'];repos=u['repositories'];nodes+=repos['nodes']
+  if not repos['pageInfo']['hasNextPage']:break
+  cursor=repos['pageInfo']['endCursor']
+ return u['contributionsCollection'],nodes
+def prepare(payload):
+ global values,langs,stars,weeks,days,total,run,best,last,end,live
+ live=bool(payload)
+ if live:
+  c,nodes=payload
+  stars={r['name'].lower():r['stargazerCount'] for r in nodes}
+  values=[c['total'+k+'Contributions'] for k in ['Commit','PullRequest','Issue']]+[sum(stars.values()),len(nodes)]
+  langs=Counter((r['primaryLanguage'] or {'name':'Other'})['name'] for r in nodes)
+  weeks=[[ (dt.date.fromisoformat(a['date']),a['contributionCount']) for a in w['contributionDays']] for w in c['contributionCalendar']['weeks']]
+  total=c['contributionCalendar']['totalContributions']
  else:
-  labels=['Cake','Forms','Cube','Employee']
-  vals=[6,3,3,2];top=[('Java',2),('Python',2)]
- title(28,28,'Stats' if data else 'Project stack','past year' if data else 'tools per project')
- title(608,28,'Languages','public repos' if data else 'featured projects')
- import math
- for i,v in enumerate(vals):
-  x=40+i*133;n=round(10*math.log1p(v)/math.log1p(max(vals+[1])))
-  h=n if t<6 else min(n,max(0,t-6-i*2))
-  for j in range(h):
-   for k in range(4):box(x+k*18,259-j*18,15,15,3+j//3)
-  txt(x,248-18*h,v,19);txt(x,292,labels[i],15,10)
- txt(201,329,'log scale' if data else 'stack size',14,11)
- total=sum(langs.values()) if data else 4
- levels=[]
- for i,(l,n) in enumerate(top):
-  levels.extend([7-i]*round(100*n/total))
-  box(869,98+i*42,16,16,7-i);txt(898,98+i*42,l[:14],17);txt(1072,98+i*42,f'{n/total:.0%}',16)
- for i in range(100):
-  x,y=i%10,i//10
-  box(610+x*22,84+y*22,19,19,(levels+[2]*100)[i] if t<8 or t>8+x+y//2 else 1)
- txt(610,324,'1 square ~ 1% of repositories' if data else 'Primary language by project',15,10,False)
-def graph():
- import math
- box(0,0,1150,315,12)
- cal=data['contributionCalendar'] if data else None
- weeks=cal['weeks'] if cal else range(53)
- size=min(20,1060//len(weeks))
- x0=(1150-len(weeks)*size)//2
- targets=[]
- for i,w in enumerate(weeks):
-  for j in range(7):
-   if cal and j>=len(w['contributionDays']):continue
-   n=w['contributionDays'][j]['contributionCount'] if cal else 0
-   x=x0+i*size;y=48+j*size
-   box(x,y,size-3,size-3,min(7,2+n.bit_length()) if n else 1)
-   if n:targets.append((n,x+8,y+8))
- if not cal:
-  for j in range(12):
-   targets.append((1,x0+size*(2+4*j)+8,56+size*((3*j+4)%7)))
- txt(40,14,'Contributions  /  past year' if cal else 'Contributions  /  animation preview',16,10)
- if cal:txt(921,14,str(cal['totalContributions'])+' total',16,7)
- for k in range(38):
-  box((k*159+73)%1140,201+(k*137+t*2)%110,2,2,4)
- ship=round(575-505*math.cos(2*pi*t/240))
- for n,x,y in sorted(targets,reverse=True)[:18]:
-  distance=abs(x-ship)
-  if distance<45:
-   r=9+int((45-distance)/7)
-   d.ellipse((x-r,y-r,x+r,y+r),outline=7,width=2)
-   if distance<21:
-    yy=y+int((260-y)*distance/21)
-    box(x,yy,3,10,8)
-    box(x-5,y-5,11,11,7)
- d.polygon([(ship,236),(ship-21,281),(ship,271),(ship+21,281)],fill=13)
- d.polygon([(ship,243),(ship-7,267),(ship+7,267)],fill=14)
- for side in [-1,1]:box(ship+side*11,280,3,5+t%5,15)
-def streak():
- import datetime
- box(0,0,1150,260,12)
- if not data:
-  txt(86,82,'GitHub activity',32)
-  txt(86,147,'Run the profile workflow to load contributions and streaks.',24,10)
-  return
- cal=data['contributionCalendar']
- days=[v for w in cal['weeks'] for v in w['contributionDays']]
- run=best=0;end=-1;current=0
- for j,a in enumerate(days):
-  run=run+1 if a['contributionCount'] else 0
+  stars={};values=[None]*5;langs=Counter(Java=2,Python=2)
+  weeks=[[(dt.date(2025,12,21)+dt.timedelta(days=i*7+j),0) for j in range(7)] for i in range(53)]
+  total='—'
+ days=sum(weeks,[]);run=best=0;end=-1
+ last=len(days)-1-int(not days[-1][1])
+ for j,(_,v) in enumerate(days):
+  if j>last:break
+  run=run+1 if v else 0
   if run>best:best,end=run,j
-  if j==len(days)-2:current=run
- if days[-1]['contributionCount']:current=run
- def dt(j):return datetime.date.fromisoformat(days[j]['date']).strftime('%d %b %y')
- last=len(days)-1-int(not days[-1]['contributionCount'])
- for x in [383,766]:box(x,38,2,180,11)
- for i,(v,label,span) in enumerate([(cal['totalContributions'],'Total contributions',dt(0)+' - '+dt(-1)),(current,'Current streak',dt(last-current+1)+' - '+dt(last) if current else 'No active streak'),(best,'Longest streak',dt(end-best+1)+' - '+dt(end) if best else 'No recorded activity')]):
-  x=192+383*i
-  if i==1:d.arc((x-56,16,x+56,128),-76,256,fill=15,width=6)
-  for y,line,sz,c in [(54,str(v),38,9),(153,label,23,15 if i==1 else 9),(203,span,18,10)]:
-   txt(round(x-font(sz,True).getlength(line)/2),y,line,sz,c)
-def projects():
- title(30,30,'Projects','selected work')
- for i in range(27):box(662+i*17,32,13,13,1+(i+t//2)%7)
+def right(x,y,v,s=16,c=10):txt(x-round(font(s,True).getlength(str(v))),y,v,s,c)
+def about():
+ title(32,32,'About','git log --graph')
+ d.rounded_rectangle((22,70,1128,318),10,outline=1,width=2)
+ txt(44,94,'$ git log --graph --oneline --decorate',17,10)
+ rows=[('career','(HEAD -> main)  Aspiring Software Engineer','now'),('skills','Java, Spring Boot, REST APIs, Docker','backend'),('focus','Cloud Engineering & DevOps','AWS'),('study','B.E. Computer Science | Chandigarh University','2025')]
+ for i,(key,v,tag) in enumerate(rows):
+  y=145+i*49
+  if i<3:box(55,y,3,55,4)
+  n=t-5-i*5
+  if t>=5 and n<0:continue
+  box(48,y-2,17,17,7 if not i else 5)
+  col=[2,4,10,9][min(3,n)] if n>=0 else 9
+  txt(83,y,key,17,5)
+  if i==0:
+   txt(171,y,'(HEAD -> main)',17,6);txt(334,y,v[16:],18,col)
+  else:txt(171,y,v,18,col)
+  right(1099,y,tag,15)
+def stats():
+ box(567,0,16,360,12)
+ title(26,30,'Stats','last 12 months' if live else 'awaiting GitHub sync')
+ title(609,30,'Languages','by repository' if live else 'featured projects')
+ for j in range(65):box(20+8*j,288,6,6,2)
+ for i,(label,v) in enumerate(zip(['Commits','PRs','Issues','Stars','Repos'],values)):
+  x=43+i*105
+  h=round(9*math.log1p(v or 0)/math.log1p(max([n or 0 for n in values]+[1])))
+  n=h if t<5 else min(h,max(0,t-5-i*2))
+  for j in range(n):
+   for k in range(3):box(x+18*k,266-j*18,15,15,2+round(5*j/max(1,h-1)))
+  if not live:
+   for j in range([7,5,2,9,4][i]):
+    for k in range(3):d.rectangle((x+k*18,266-j*18,x+k*18+14,280-j*18),outline=2)
+  txt(x-4,239-18*(n if live else [7,5,2,9,4][i]),f'{v:,}' if live else '—',19)
+  txt(x-5,304,label,15,10)
+ txt(201,337,'log scale' if live else 'preview',13,11)
+ top=langs.most_common(5);count=sum(langs.values()) or 1
+ if len(langs)>5:top[4]=('Other',count-sum(v for _,v in top[:4]))
+ levels=[];cum=0
+ for i,(key,n) in enumerate(top):
+  cum+=n;col=[7,5,4,3,10][i]
+  levels.extend([col]*(round(100*cum/count)-len(levels)))
+  box(866,87+i*39,16,16,col);txt(892,87+i*39,key[:15],16)
+  right(1123,87+i*39,f'{n/count:.0%}',16,9)
+ for j in range(100):
+  x,y=j%10,j//10
+  if t<5 or (t-5)*5>j:box(611+x*22,77+y*22,19,19,(levels+[1]*100)[j])
+ txt(611,332,'1 square ~ 1%',14,10)
+def heat():
+ title(32,32,'Contributions','last 12 months' if live else 'awaiting GitHub sync')
+ for i,k in enumerate(['Mon','Wed','Fri']):txt(55,113+i*27,k,12,10)
+ prev=None;idx=0
+ for i,w in enumerate(weeks):
+  x=85+round(i*13.4)
+  if live and w[0][0].month!=prev and i<51:
+   txt(x,79,w[0][0].strftime('%b'),12,10);prev=w[0][0].month
+  for date,n in w:
+   y=101+13*((date.weekday()+1)%7)
+   if t<6 or i<=(t-6)*2:
+    box(x,y,11,11,min(7,2+n.bit_length()) if n else 1)
+    if end-best<idx<=end:d.rectangle((x-1,y-1,x+11,y+11),outline=8)
+   idx+=1
+ for i in range(14):box(836,78+12*i,4,6,2)
+ d.rectangle((86,212,98,224),fill=4,outline=8)
+ txt(107,213,'Longest streak',13,10);txt(651,213,'Less',12,10)
+ for i in range(5):box(686+15*i,212,12,12,1+i*1 if i<4 else 7)
+ txt(765,213,'More',12,10)
+ def stamp(i):return days[i][0].strftime('%b %d, %Y')
+ def span(n,k):return days[k-n+1][0].strftime('%b %d')+' - '+stamp(k) if n else ''
+ for i,(label,v,sub) in enumerate([('Total contributions',total,stamp(0)+' - present'),('Current streak',str(run)+' days',span(run,last)),('Longest streak',str(best)+' days',span(best,end))]):
+  y=72+i*72;txt(866,y,label,15,10);txt(866,y+20,v if live else '—',26,5 if i==2 else 9)
+  if live:txt(866,y+52,sub,13,10)
+ txt(85,251,f'{total:,} contributions in the last year' if live else 'GitHub Actions loads your activity after the first sync.',16)
+def heading():
+ title(32,35,'Projects','click a card to open it')
+ for j in range(26):box(720+15*j,36,12,12,max(1,min(7,1+int((j+sin(t*.3)*3)/4))))
 def card(i):
- v,line,more,stack=[
- ("Cake Delight","Route cake orders through an API","gateway and RabbitMQ services.","Java / Spring Boot / Docker"),
- ("Smart Contact Form","Detect and fill contact forms","across different page layouts.","Python / Selenium / OpenAI API"),
- ("AI Rubik’s Cube Solver","Predict the next move from a","scrambled cube state.","Python / TensorFlow / NumPy"),
- ("Employee Management","Manage employee records through","a Spring Boot microservice.","Java / Spring Boot")][i]
- txt(25,30,'>',24,6);txt(54,30,v,24)
- for j in range(9):box(493+j%3*12,26+j//3*12,10,10,2+(j+t//3+i)%6)
- txt(25,90,line,20);txt(25,118,more,20)
- txt(25,177,stack,17,6)
-sizes=[370,260,360,315,80,220,220,220,220]
-names=['identity','streak','stats','contributions','projects','cake','forms','cube','employee']
+ label,slug,desc,lang=projects[i]
+ if 5<=t<7+i:return
+ d.rectangle((29,30,46,54),outline=6,width=2);d.line([(29,58),(37,53),(46,55)],fill=6,width=2)
+ txt(62,31,label,23)
+ for j in range(9):box(507+j%3*12,26+j//3*12,10,10,2+(j+t//4)%6)
+ txt(62,65,'github.com/'+user+'/'+slug[:28]+('…' if len(slug)>28 else ''),14,10)
+ txt(26,102,desc,18)
+ box(26,157,12,12,15 if lang=='Java' else 13);txt(48,157,lang,15,10)
+ star=stars.get(slug.lower())
+ right(536,157,'★ '+str(star) if star is not None else 'View repo ↗',15)
+names=['identity','about','stats','contributions','projects','cake','forms','cube','employee']
+sizes=[370,336,360,300,90,192,192,192,192]
 def frame(i,k):
- global d,t
- t=k
- a=canvas(1150 if i<5 else 565,sizes[i]);d=ImageDraw.Draw(a)
- if i<5:[hero,streak,stats,graph,projects][i]()
+ global t,d
+ t=k;a=canvas(1150 if i<5 else 566,sizes[i]);d=ImageDraw.Draw(a)
+ if i<5:[hero,about,stats,heat,heading][i]()
  else:card(i-5)
  return a
 def render(i):
- count,ms={0:(150,40),1:(1,100),3:(240,50)}.get(i,(40,140))
+ count,ms,period=[(150,40,11000),(30,70,6100),(30,60,8900),(36,60,7900),(42,90,6500)][min(i,4)]
  frames=[frame(i,k) for k in range(count)]
- duration=[ms]*count
- if i==0:duration[-1]=5000
- frames[0].save('assets/'+names[i]+'.gif',save_all=True,append_images=frames[1:],duration=duration,loop=0,optimize=False)
+ lengths=[ms]*count;lengths[-1]+=period-ms*count
+ frames[0].save('assets/'+names[i]+'.gif',save_all=True,append_images=frames[1:],duration=lengths,loop=0,optimize=False)
 if __name__=='__main__':
- os.makedirs('assets',exist_ok=True)
- with Pool(3) as pool:pool.map(render, [1,2,3] if data else range(9))
+ prepare(fetch())
+ for i in range(9):render(i)

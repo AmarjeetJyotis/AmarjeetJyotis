@@ -1,11 +1,31 @@
 <a href="https://amarjeett.vercel.app/"><img width="100%" src="assets/identity.gif" alt="Amarjeet Kumar — Software Engineer | Cloud &amp; DevOps Enthusiast"></a>
 
+<img width="100%" src="assets/about.gif" alt="About Amarjeet • Aspiring software engineer focused on cloud engineering and DevOps • Chandigarh University, 2025">
+
+<a href="https://github.com/AmarjeetJyotis?tab=repositories"><img width="100%" src="assets/stats.gif" alt="Activity, public repository stars, repositories and language breakdown"></a>
+
+<a href="https://github.com/AmarjeetJyotis#year-list-container"><img width="100%" src="assets/contributions.gif" alt="Contribution calendar and streaks over the past year"></a>
+
+<img width="100%" src="assets/projects.gif" alt="Projects — click a card to view the repository">
+
+<p align="center">
+<a href="https://github.com/AmarjeetJyotis/Cake-Delight-A-Cloud-Native-Cake-Ordering-Platform"><img width="49%" src="assets/cake.gif" alt="Cake Delight — cloud-native cake ordering platform"></a>
+<a href="https://github.com/AmarjeetJyotis/Smart-Contact-Form-Automation"><img width="49%" src="assets/forms.gif" alt="Smart Contact Form Automation"></a>
+</p>
+<p align="center">
+<a href="https://github.com/AmarjeetJyotis/Ai-Rubiks-Cube-Solver"><img width="49%" src="assets/cube.gif" alt="AI Rubik’s Cube Solver"></a>
+<a href="https://github.com/AmarjeetJyotis/Employee-Management-Microservice-using-SpringBoot"><img width="49%" src="assets/employee.gif" alt="Employee Management Microservice using Spring Boot"></a>
+</p>
+
 <p align="center">
 <a href="https://amarjeett.vercel.app/">Portfolio</a> ·
 <a href="https://drive.google.com/file/d/1OOUlZD42tTtS9-9VdFJlwqw6Rsz8WN7f/view">Résumé</a> ·
 <a href="https://www.linkedin.com/in/amarjeet-jyotish/">LinkedIn</a> ·
 <a href="mailto:ak7462514@gmail.com">Email</a>
 </p>
+
+<details>
+<summary>About me · full terminal</summary>
 
 ## 👨‍💻 About Me
 
@@ -41,16 +61,10 @@ Backend Development | Software Engineering
 $ echo "Learning, Building and Growing 🚀"
 ```
 
-<img width="100%" src="assets/projects.gif" alt="Projects — click a card to view the repository">
+</details>
 
-<p align="center">
-<a href="https://github.com/AmarjeetJyotis/Cake-Delight-A-Cloud-Native-Cake-Ordering-Platform"><img width="49%" src="assets/cake.gif" alt="Cake Delight — cloud-native cake ordering platform"></a>
-<a href="https://github.com/AmarjeetJyotis/Smart-Contact-Form-Automation"><img width="49%" src="assets/forms.gif" alt="Smart Contact Form Automation"></a>
-</p>
-<p align="center">
-<a href="https://github.com/AmarjeetJyotis/Ai-Rubiks-Cube-Solver"><img width="49%" src="assets/cube.gif" alt="AI Rubik’s Cube Solver"></a>
-<a href="https://github.com/AmarjeetJyotis/Employee-Management-Microservice-using-SpringBoot"><img width="49%" src="assets/employee.gif" alt="Employee Management Microservice using Spring Boot"></a>
-</p>
+<details>
+<summary>Languages, tools & profiles</summary>
 
 ## 🛠️ Languages & Tools
 
@@ -94,12 +108,6 @@ $ echo "Learning, Building and Growing 🚀"
 <a href="mailto:ak7462514@gmail.com">ak7462514@gmail.com</a>
 </p>
 
-## 📊 GitHub Stats
-
-<p align="center"><img width="92%" src="assets/streak.gif" alt="Total contributions, current streak and longest streak in the past year"></p>
-
-<a href="https://github.com/AmarjeetJyotis?tab=repositories"><img width="100%" src="assets/stats.gif" alt="Activity and languages"></a>
-
-<a href="https://github.com/AmarjeetJyotis#year-list-container"><img width="100%" src="assets/contributions.gif" alt="Animated spaceship flying over the contribution calendar"></a>
+</details>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=AmarjeetJyotis&amp;label=Profile%20views&amp;color=238636&amp;style=flat" alt="Profile views"></p>
