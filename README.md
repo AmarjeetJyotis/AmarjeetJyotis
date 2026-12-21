@@ -22,13 +22,6 @@
 <a href="https://github.com/AmarjeetJyotis/Employee-Management-Microservice-using-SpringBoot"><img width="49%" src="assets/employee.gif" alt="Employee Management Microservice using Spring Boot"></a>
 </p>
 
-<p align="center">
-<a href="https://amarjeett.vercel.app/">Portfolio</a> ·
-<a href="https://drive.google.com/file/d/1OOUlZD42tTtS9-9VdFJlwqw6Rsz8WN7f/view">Résumé</a> ·
-<a href="https://www.linkedin.com/in/amarjeet-jyotish/">LinkedIn</a> ·
-<a href="mailto:ak7462514@gmail.com">Email</a>
-</p>
-
 <details>
 <summary>About me · full terminal</summary>
 
@@ -73,49 +66,27 @@ $ echo "Learning, Building and Growing 🚀"
 </details>
 
 <details open>
-<summary>Languages, tools & profiles</summary>
+<summary>Languages, tools &amp; profiles</summary>
 
-## 🛠️ Languages & Tools
+<img width="100%" src="assets/toolkit.gif" alt="Cloud &amp; DevOps · AWS · Docker · Kubernetes · Terraform · Jenkins · Linux | Backend · Node.js · Express · Spring Boot · REST APIs · RabbitMQ | Languages · JavaScript · TypeScript · Python · Java · C++ | Frontend · React · Next.js · Tailwind CSS · HTML · CSS · Bootstrap | Databases · MongoDB · PostgreSQL · MySQL · Redis | Developer tools · Git · GitHub · VS Code · Postman · Vite">
 
-> ## Programming Languages
-
-<p align="center"><img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp" alt="JavaScript, TypeScript, Python, Java, C++"></p>
-
-> ## Frontend
-
-<p align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap" alt="React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap"></p>
-
-> ## Backend
-
-<p align="center"><img src="https://skillicons.dev/icons?i=spring,nodejs,express,rabbitmq" alt="Spring Boot, Node.js, Express, RabbitMQ"></p>
-
-> ## Database
-
-<p align="center"><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" alt="MySQL, PostgreSQL, MongoDB, Redis"></p>
-
-> ## DevOps & Cloud
-
-<p align="center"><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,jenkins,linux" alt="Docker, Kubernetes, AWS, Terraform, Jenkins, Linux"></p>
-
-> ## Tools
-
-<p align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vite" alt="Git, GitHub, VS Code, Postman, Vite"></p>
-
-## 🔗 Connect with Me
+<a href="mailto:ak7462514@gmail.com"><img width="100%" src="assets/connect.gif" alt="Contact Amarjeet Kumar at ak7462514@gmail.com"></a>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/amarjeet-jyotish/"><img height="38" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
-<a href="mailto:ak7462514@gmail.com"><img height="38" src="https://skillicons.dev/icons?i=gmail" alt="Email Amarjeet"></a>
-<a href="https://www.instagram.com/amarjeetjyotish/"><img height="38" src="https://skillicons.dev/icons?i=instagram" alt="Instagram"></a>
-<a href="https://github.com/AmarjeetJyotis?tab=repositories"><img height="38" src="https://skillicons.dev/icons?i=github" alt="GitHub repositories"></a>
+<a href="https://amarjeett.vercel.app/"><img width="24%" src="assets/portfolio.png" alt="Portfolio"></a>
+<a href="https://drive.google.com/file/d/1OOUlZD42tTtS9-9VdFJlwqw6Rsz8WN7f/view"><img width="24%" src="assets/resume.png" alt="Resume"></a>
+<a href="https://www.linkedin.com/in/amarjeet-jyotish/"><img width="24%" src="assets/linkedin.png" alt="LinkedIn"></a>
+<a href="mailto:ak7462514@gmail.com"><img width="24%" src="assets/email.png" alt="Email"></a>
 </p>
 
 <p align="center">
-<a href="https://leetcode.com/u/AmarjeetJyotish/">LeetCode</a> ·
-<a href="https://www.facebook.com/amarjeetaryan.aaryan">Facebook</a> ·
-<a href="https://linktr.ee/AmarjeetKumarJyotish">Linktree</a> ·
-<a href="mailto:ak7462514@gmail.com">ak7462514@gmail.com</a>
+<a href="https://leetcode.com/u/AmarjeetJyotish/"><img width="24%" src="assets/leetcode.png" alt="LeetCode"></a>
+<a href="https://linktr.ee/AmarjeetKumarJyotish"><img width="24%" src="assets/linktree.png" alt="Linktree"></a>
+<a href="https://www.instagram.com/amarjeetjyotish/"><img width="24%" src="assets/instagram.png" alt="Instagram"></a>
+<a href="https://www.facebook.com/amarjeetaryan.aaryan"><img width="24%" src="assets/facebook.png" alt="Facebook"></a>
 </p>
+
+<p align="center"><a href="https://github.com/AmarjeetJyotis?tab=repositories">Browse all repositories</a></p>
 
 </details>
 
