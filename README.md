@@ -1,191 +1,157 @@
-<h1 align="center">Hey There! 👋</h1>
 
-<h2 align="center">I’m <strong>AMARJEET KUMAR</strong></h2>
+<h1 align="center">Hi 👋, I'm Amarjeet Kumar</h1>
 
-<h3 align="center">Software Engineer | AI Enthusiast | Cloud Native Microservices 🚀</h3>
-
-<p align="center">Let’s Build Intelligent and Scalable Web Solutions!</p>
+<h3 align="center">
+  Cloud-Native Software Engineer | AWS & DevOps Enthusiast
+</h3>
 
 <p align="center">
-  <a href="https://amarjeett.vercel.app/">Portfolio</a> -
-  <a href="https://www.linkedin.com/in/amarjeet-jyotish/">LinkedIn</a> -
-  <a href="https://linktr.ee/AmarjeetKumarJyotish">LinkTree</a> -
-  <a href="https://twitter.com/">Twitter</a> -
-  <a href="https://www.facebook.com/amarjeetaryan.aaryan">Facebook</a> -
-  <a href="https://www.instagram.com/amarjeetjyotish/">Instagram</a>
+  Building scalable applications, exploring cloud infrastructure,
+  and automating modern software delivery.
 </p>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=amarjeetjyotish&label=Profile%20views&color=0e75b6&style=flat" alt="amarjeetjyotish" /> </p>
+<p align="center">
+  <a href="https://amarjeett.vercel.app/">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/amarjeet-jyotish/">LinkedIn</a> •
+  <a href="https://linktr.ee/AmarjeetKumarJyotish">Linktree</a> •
+  <a href="mailto:ak7462514@gmail.com">Email Me</a>
+</p>
 
-<img src="https://res.cloudinary.com/pritish007/image/upload/v1627925236/Personal%20Portfolio/animation_crd0kk.gif" min-width="300px" max-width="300px" width="350px" align="right"> 
- 📌 About Me
-
-- 🌱 Currently working on AI projects, mastering **React.js / Next.js**, and building scalable apps using **AWS**, **Redux**, and **PostgreSQL**.
-
-- 👨‍💻 Check out all my major projects here: [Linktree](https://linktr.ee/AmarjeetKumarJyotish)
-
-- 👨‍💻 Check my Portfolio: [Portfolio](https://amarjeett.vercel.app/)
-
-- 💬 Ask me about **Web Development, React.js, AI Projects, or Software Engineering**
-
-- 📫 How to reach me: **ak7462514@gmail.com**
-
-- 📄 View my resume: [Click here](https://drive.google.com/file/d/1OOUlZD42tTtS9-9VdFJlwqw6Rsz8WN7f/view)
-
-- ⚡ Fun fact: **I’m probably solving coding problems and smiling through the bugs 😄🤘**
-
-
-## 🏆 GitHub Trophy Cabinet
-
-  [![trophy](https://github-profile-trophy.vercel.app/?username=ryo-ma)](https://github.com/ryo-ma/github-profile-trophy)
-
-
----
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/amarjeet-jyotish/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/amarjeet-jyotish/" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/amarjeetaryan.aaryan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/amarjeetaryan.aaryan" height="30" width="40" /></a>
-<a href="https://instagram.com/amarjeetjyotish" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="amarjeetjyotish" height="30" width="40" /></a>
-<a href="https://leetcode.com/u/AmarjeetJyotish/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/amarjeetjyotish/" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AmarjeetJyotis&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
 
-## My favorite tools and technologies ⚙️
+## 👨‍💻 About Me
 
-> Tools and technologies that I have worked with and am interested in
+- 🎓 Computer Science & Engineering graduate from **Chandigarh University (2025)**.
+- 💼 Selected for **Advanced Associate Software Engineer – Cloud-Native Microservices Engineering at Accenture**.
+- ☁️ Interested in **Cloud Engineering, AWS, DevOps, Cloud-Native Architecture and Infrastructure Automation**.
+- 🚀 Exploring **Docker, Kubernetes, Terraform, Jenkins, CI/CD and Linux**.
+- 💻 Programming experience with **C++, Java, Python, JavaScript and SQL**.
+- 🔧 Interested in backend development, REST APIs, Spring Boot and Microservices.
+- 🧠 Solved **1200+ coding problems** on LeetCode and GeeksforGeeks.
+- 📚 Authored 5+ research papers, with 3 published, including a Springer-indexed paper presented at ICICC-2025.
 
-<table>
-  <tr>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="icon" width="65" height="65" />
-      <br>C#
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
-      </a>
-      <br>Python
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
-      <br>Javascript
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="65" height="65" />
-      <br>C++
-    </td>
-       <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="icon" width="65" height="65" />
-      <br>Django
-    </td>
-       <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" width="65" height="65" alt="GitHub" />
-      <br>Github
-    </td>
-          <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="65" height="65" alt="Rest API" />
-      <br>Rest API
-    </td>
-          <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="65" height="65" alt="Rest API" />
-      <br>Docker
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="icon" width="50" height="50" />
-      <br>Nginx
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
-      <br>Git
-    </td>
-    <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=gitlab" width="48" height="48" alt="GitLab" />
-      <br>GitLab
-    </td>
-    <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" />
-      <br>HTML
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="css" />
-      <br>CSS
-    </td>
-    <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="bootstrap" />
-      <br>Bootstrap
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="tailwind" />
-      <br>Tailwind
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=jquery" width="48" height="48" alt="jquery" />
-      <br>JQuery
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="jquery" />
-      <br>PostgreSQL
-    </td>
-            <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=dotnet" width="48" height="48" alt="ASP.NET Core" />
-      <br>ASP.NET
-    </td>
-  </tr>
-   <tr>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" />
-      <br>Redis
-    </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" />
-      <br>Postman
-    </td>
-            <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
-      <br>Linux
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=dart" width="48" height="48" alt="dart" />
-      <br>Dart
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=rabbitmq" width="48" height="48" alt="dart" />
-      <br>RabbitMQ
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=sentry" width="48" height="48" alt="dart" />
-      <br>sentry
-    </td>
-    <td align="center" width="96">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Celery_logo.png" width="48" height="48" alt="dart" />
-      <br>Celery
-    </td>
-    <td align="center" width="96">
-        <img src="https://docusaurus.io/img/docusaurus_keytar.svg" width="48" height="48" alt="dart" />
-      <br>Docusaurus
-    </td>
-    <td align="center" width="96">
-        <img src="https://bruhin.software/img/logos/pytest.svg" width="40" height="40" alt="dart" />
-      <br>Pytest
-    </td>
-  </tr>
- <tr>
- </tr>
-</table>
+🎯 **Career Focus:** Growing towards Cloud Engineer, DevOps Engineer and Platform Engineer roles.
 
-## 📊 GitHub Insights & Activity
+---
+
+## ☁️ Cloud & DevOps Technologies
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmarjeetJyotis&theme=default&show_icons=true&hide_border=true&layout=compact" height="180" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api?username=AmarjeetJyotis&theme=default&show_icons=true&hide_border=true&count_private=true" height="180" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,linux,git,github" alt="Cloud and DevOps Skills" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmarjeetJyotis&theme=default&hide_border=true" />
+  <b>AWS • Docker • Kubernetes • Terraform • Jenkins • CI/CD • Linux • Git • GitHub</b>
 </p>
 
+## 💻 Programming & Backend Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,spring,nodejs,express,mongodb,postgres,mysql" alt="Programming and Backend Skills" />
+</p>
+
+<p align="center">
+  <b>C++ • Java • Python • JavaScript • Spring Boot • Node.js • Express.js • MongoDB • PostgreSQL • MySQL</b>
+</p>
+
+## 🎨 Frontend Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,redux" alt="Frontend Skills" />
+</p>
+
+<p align="center">
+  <b>React.js • Next.js • HTML5 • CSS3 • Tailwind CSS • Redux</b>
+</p>
+
+## 🤖 AI & Machine Learning
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,opencv" alt="AI and Machine Learning Skills" />
+</p>
+
+<p align="center">
+  <b>Machine Learning • Deep Learning • Computer Vision • NLP • TensorFlow • OpenCV</b>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### ☁️ Cloud & Software Engineering
+
+| Project | Description |
+|---|---|
+| [Full-Stack E-Commerce Platform](https://github.com/AmarjeetJyotis/Full-Stack-E-commerce-App-in-Next.js-15) | Modern e-commerce application using Next.js. |
+| [Smart Contact Form Automation](https://github.com/AmarjeetJyotis/Smart-Contact-Form-Automation) | Automated contact form workflow using Selenium and OpenAI API. |
+
+### 🤖 AI & Machine Learning
+
+| Project | Description |
+|---|---|
+| [AI-Powered Pneumonia Detection](https://github.com/AmarjeetJyotis/Predict-Pneumonia-Disease) | Deep learning-based pneumonia detection using medical images. |
+| [Face Recognition Attendance System](https://github.com/AmarjeetJyotis/Face-Recognition-Attendance-System) | Automated attendance using face recognition. |
+| [AI Rubik's Cube Solver](https://github.com/AmarjeetJyotis/Ai-Rubiks-Cube-Solver) | AI-based Rubik's Cube solving project. |
+| [Customer Churn Prediction](https://github.com/AmarjeetJyotis/Customer-Churn-Prediction) | Machine learning model for customer churn prediction. |
+
+<p align="center">
+  <a href="https://github.com/AmarjeetJyotis?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
+  </a>
+</p>
+
+---
+
+## 🏆 Coding Profiles
+
+<p align="center">
+  <a href="https://leetcode.com/u/AmarjeetJyotish/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+  <a href="https://www.geeksforgeeks.org/user/">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
+  </a>
+  <a href="https://www.hackerrank.com/">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AmarjeetJyotis&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmarjeetJyotis&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AmarjeetJyotis&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+## 📬 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/amarjeet-jyotish/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/AmarjeetJyotis">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:ak7462514@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://amarjeett.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>Thanks for visiting my profile! Let's connect and build something impactful. 🚀</b>
+</p>
