@@ -63,7 +63,7 @@ def hero():
 import datetime as dt, math
 from pathlib import Path
 projects=[
- ('Cake Delight','Cake-Delight-A-Cloud-Native-Cake-Ordering-Platform','Cake ordering with Spring Boot and RabbitMQ.','Java'),
+ ('Cake Delight','Cake-Delight-A-Cloud-Native-Cake-Ordering-Platform','Cake orders via Node.js, Express & RabbitMQ.','JavaScript'),
  ('Smart Contact Form','Smart-Contact-Form-Automation','Automates form entry with Selenium and AI.','Python'),
  ('AI Rubik’s Cube Solver','Ai-Rubiks-Cube-Solver','Predicts cube moves using a neural network.','Python'),
  ('Employee Management','Employee-Management-Microservice-using-SpringBoot','A Spring Boot service for employee records.','Java')]
@@ -186,7 +186,7 @@ def card(i):
  if t<11+i:return
  txt(26,102,desc,18)
  if t<15+i:return
- box(26,157,12,12,15 if lang=='Java' else 13);txt(48,157,lang,15,10)
+ box(26,157,12,12,7 if lang=='JavaScript' else 15 if lang=='Java' else 13);txt(48,157,lang,15,10)
  star=stars.get(slug.lower())
  right(536,157,'★ '+str(star) if star is not None else 'View repo ↗',15)
 names=['identity','about','stats','contributions','projects','cake','forms','cube','employee']
