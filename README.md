@@ -2,14 +2,14 @@
 
 <img width="100%" src="assets/about.gif" alt="About Amarjeet Kumar — Cloud, DevOps and backend development. Expand the full terminal below for all ten entries.">
 
-<!-- activity:start -->
-<p align="center">
-<a href="https://github.com/AmarjeetJyotis?tab=repositories"><img width="49%" src="assets/stats.gif" alt="Commits, PRs and issues in the past year, plus current public non-fork stars and repositories"></a>
-<a href="https://github.com/AmarjeetJyotis?tab=repositories"><img width="49%" src="assets/languages.gif" alt="Primary languages by public non-fork repository count"></a>
-</p>
+<a href="mailto:ak7462514@gmail.com"><img width="100%" src="assets/connect.gif" alt="Contact Amarjeet Kumar at ak7462514@gmail.com"></a>
 
-<a href="https://github.com/AmarjeetJyotis#year-list-container"><img width="100%" src="assets/contributions.gif" alt="Contributions, current and longest streak in the past year"></a>
-<!-- activity:end -->
+<p align="center">
+<a href="https://amarjeett.vercel.app/"><img width="24%" src="assets/portfolio.png" alt="Portfolio"></a>
+<a href="https://drive.google.com/file/d/1OOUlZD42tTtS9-9VdFJlwqw6Rsz8WN7f/view"><img width="24%" src="assets/resume.png" alt="Resume"></a>
+<a href="https://www.linkedin.com/in/amarjeet-jyotish/"><img width="24%" src="assets/linkedin.png" alt="LinkedIn"></a>
+<a href="mailto:ak7462514@gmail.com"><img width="24%" src="assets/email.png" alt="Email"></a>
+</p>
 
 <img width="100%" src="assets/projects.gif" alt="Projects — click a card to view the repository">
 
@@ -66,18 +66,20 @@ $ echo "Learning, Building and Growing 🚀"
 </details>
 
 <details open>
-<summary>Languages, tools &amp; profiles</summary>
+<summary>Languages &amp; tools</summary>
 
 <img width="100%" src="assets/toolkit.gif" alt="Cloud &amp; DevOps · AWS · Docker · Kubernetes · Terraform · Jenkins · Linux | Backend · Node.js · Express · Spring Boot · REST APIs · RabbitMQ | Languages · JavaScript · TypeScript · Python · Java · C++ | Frontend · React · Next.js · Tailwind CSS · HTML · CSS · Bootstrap | Databases · MongoDB · PostgreSQL · MySQL · Redis | Developer tools · Git · GitHub · VS Code · Postman · Vite">
 
-<a href="mailto:ak7462514@gmail.com"><img width="100%" src="assets/connect.gif" alt="Contact Amarjeet Kumar at ak7462514@gmail.com"></a>
+</details>
 
+<!-- activity:start -->
 <p align="center">
-<a href="https://amarjeett.vercel.app/"><img width="24%" src="assets/portfolio.png" alt="Portfolio"></a>
-<a href="https://drive.google.com/file/d/1OOUlZD42tTtS9-9VdFJlwqw6Rsz8WN7f/view"><img width="24%" src="assets/resume.png" alt="Resume"></a>
-<a href="https://www.linkedin.com/in/amarjeet-jyotish/"><img width="24%" src="assets/linkedin.png" alt="LinkedIn"></a>
-<a href="mailto:ak7462514@gmail.com"><img width="24%" src="assets/email.png" alt="Email"></a>
+<a href="https://github.com/AmarjeetJyotis?tab=repositories"><img width="49%" src="assets/stats.gif" alt="Commits, PRs and issues in the past year, plus current public non-fork stars and repositories"></a>
+<a href="https://github.com/AmarjeetJyotis?tab=repositories"><img width="49%" src="assets/languages.gif" alt="Primary languages by public non-fork repository count"></a>
 </p>
+
+<a href="https://github.com/AmarjeetJyotis#year-list-container"><img width="100%" src="assets/contributions.gif" alt="Contributions, current and longest streak in the past year"></a>
+<!-- activity:end -->
 
 <p align="center">
 <a href="https://leetcode.com/u/AmarjeetJyotish/"><img width="24%" src="assets/leetcode.png" alt="LeetCode"></a>
@@ -87,7 +89,5 @@ $ echo "Learning, Building and Growing 🚀"
 </p>
 
 <p align="center"><a href="https://github.com/AmarjeetJyotis?tab=repositories">Browse all repositories</a></p>
-
-</details>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=AmarjeetJyotis&amp;label=Profile%20views&amp;color=238636&amp;style=flat" alt="Profile views"></p>
