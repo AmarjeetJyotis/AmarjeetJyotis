@@ -6,7 +6,7 @@
 
 <p align="center">
 <a href="https://amarjeett.vercel.app/"><img width="24%" src="assets/portfolio.png" alt="Portfolio"></a>
-<a href="[https://drive.google.com/file/d/1OOUlZD42tTtS9-9VdFJlwqw6Rsz8WN7f/view](https://drive.google.com/file/d/1ezUc9M-mUit2DxQ7ul_TS05-k3urJzXt/view?usp=sharing)"><img width="24%" src="assets/resume.png" alt="Resume"></a>
+<a href="https://drive.google.com/file/d/1OOUlZD42tTtS9-9VdFJlwqw6Rsz8WN7f/view"><img width="24%" src="assets/resume.png" alt="Resume"></a>
 <a href="https://www.linkedin.com/in/amarjeet-jyotish/"><img width="24%" src="assets/linkedin.png" alt="LinkedIn"></a>
 <a href="mailto:ak7462514@gmail.com"><img width="24%" src="assets/email.png" alt="Email"></a>
 <a href="https://leetcode.com/u/AmarjeetJyotish/"><img width="24%" src="assets/leetcode.png" alt="LeetCode"></a>
